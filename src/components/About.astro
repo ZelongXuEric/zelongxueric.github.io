@@ -48,6 +48,8 @@ const interests = list ? [...list[0].matchAll(/<li>([\s\S]*?)<\/li>/g)].map((ite
     background: #eef5f6;
     border-left: 3px solid var(--accent);
     border-radius: 0 4px 4px 0;
+    /* One line on a desktop; where the column is too narrow for that, the lines break evenly. */
+    text-wrap: balance;
   }
   @media (max-width: 760px) {
     .intro__band { grid-template-columns: minmax(0, 1fr); margin: 20px 0 10px; }
