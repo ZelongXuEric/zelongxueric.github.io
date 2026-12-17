@@ -108,15 +108,17 @@ const poster = d.video && d.image ? await getImage({ src: d.image, width: 854, f
   .pub__title { font-size: 16px; line-height: 1.5; font-weight: 600; overflow-wrap: anywhere; }
   .pub__title a { text-decoration: none; }
   .pub__title a:hover { text-decoration: underline; }
-  .pub__authors { font-size: 14px; line-height: 1.65; color: var(--muted); margin-top: 3px; }
+  .pub__authors { font-size: 13px; line-height: 1.65; color: var(--muted); margin-top: 3px; }
   /* A name never breaks, and holds its comma so a line cannot start with one. */
   .pub__author { display: inline-block; max-width: 100%; }
   .pub__me { font-weight: 600; color: var(--ink); }
   .pub__equal { position: relative; top: -0.4em; font-size: 0.75em; line-height: 0; font-weight: 400; vertical-align: baseline; }
   .pub__contribution { margin-top: 2px; font-size: 12.5px; line-height: 1.5; color: var(--muted); }
-  .pub__meta { display: flex; flex-wrap: wrap; column-gap: 9px; font-size: 14px; color: var(--muted); margin-top: 3px; }
+  .pub__meta { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 9px; font-size: 13px; line-height: 1.6; color: var(--muted); margin-top: 3px; }
   .pub__meta span + span::before { content: '/'; margin-right: 9px; color: var(--muted); }
-  .pub__venue { color: var(--ink); font-weight: 500; }
+  /* The serif italic is set at 14px so that its letters match the height of the 13px text beside and
+     above it; the fixed line height keeps the row as tall as a status row. */
+  .pub__venue { font-family: var(--serif); font-style: italic; font-size: 14px; line-height: 20.8px; font-weight: 600; color: var(--venue); }
   .pub__summary { font-size: 15px; line-height: 1.6; margin-top: 5px; }
   .pub__resources { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 12px; margin-top: 5px; font-size: 14px; }
   .pub__resources > a, summary { min-height: 28px; display: inline-flex; align-items: center; }

@@ -5,8 +5,9 @@ authors:
   - Yan Li
   - Wenhe Hu
   - Xiyang Hu
-status: under-review
-year: 2026
+venue: ICLR 2027
+status: published
+year: 2027
 order: 2
 summary: "Learning audio-visual temporal correspondence from input timing alone, without extra annotations or inference-time cost."
 arxiv: "2609.34363"

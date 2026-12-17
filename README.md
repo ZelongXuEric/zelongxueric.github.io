@@ -77,7 +77,7 @@ are. The status decides the line under the authors:
 
 | `status` | Shown as | Use for |
 | --- | --- | --- |
-| `published` | the `venue`, in the darker text color | accepted or published work |
+| `published` | the `venue`, in deep red serif italic | accepted or published work |
 | `preprint` | Preprint | a public preprint that is not under review |
 | `under-review` | Under review | submitted work; the submission venue is never named |
 | `manuscript` | Manuscript | unpublished work that is neither public nor submitted |
@@ -149,7 +149,9 @@ and the resting view are constants at the top of `src/lib/contactFigure.ts`.
 ## Typography
 
 IBM Plex Sans is the text face. The English name uses Source Serif 4, and the
-research interests use Caveat (SIL OFL 1.1), a handwriting face. The
+venue names of published papers use its italic in deep red (`--venue`), set
+one pixel larger than the author and status lines so that the letters match in
+height. The research interests use Caveat (SIL OFL 1.1), a handwriting face. The
 Chinese name (`nameZh` in `profile.yaml`)
 uses Noto Serif SC (SIL OFL 1.1), subset to exactly 徐泽龙 in
 `src/assets/fonts/noto-serif-sc-name.woff2` (2.5 KB). If the name changes,
