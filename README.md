@@ -1,7 +1,7 @@
 # Zelong Xu - research homepage
 
 A static academic homepage built with Astro. The page consists of a compact profile
-sidebar, a short biography, and one ordered research list. There is no backend or
+sidebar, a short biography, and the research list in two groups. There is no backend or
 client-side framework. The portrait, paper figures, and fonts are served locally.
 
 ## Development
@@ -86,11 +86,14 @@ A manuscript has no paper link. The circuit discovery paper is one: it must not
 link to a copy or be described as under review.
 
 The Agents' Physical Gaokao (`2026-frontierpro.md`, its earlier name),
-LiveWorldBench, and Space Odyssey author lists are abbreviated as in the CV. Replace them with the full lists, and add links, once the papers
-are public.
+LiveWorldBench, and Space Odyssey author lists are abbreviated as in the CV.
+Replace them with the full lists, and add links, once the papers are public.
 
-Entries sort by `order`, then newest first using optional `date` or `year`.
-There are no year groups, badges, filters, or duplicated news announcements.
+The list has two headings: "Publications" holds the `published` entries, and
+"Under Review & Manuscripts" holds all the others. Rename the second heading in
+`Publications.astro` if a `preprint` entry is added. Within each group, entries
+sort by `order`, then newest first using optional `date` or `year`. There are no
+year groups, badges, filters, or duplicated news announcements.
 
 ## Figures
 
@@ -210,7 +213,7 @@ change.
 src/components/Profile.astro       Portrait, English and Chinese name, contact links
 src/components/ContactFigure.astro Intro figure: the canvas and its script
 src/components/About.astro         Introduction with the research interests and figure, application status
-src/components/Publications.astro  Research heading and ordered list
+src/components/Publications.astro  The two headings and their ordered lists
 src/components/Publication.astro   Figure, paper metadata, links, abstract disclosure
 src/components/Footer.astro        Last-updated date (build date)
 src/layouts/Base.astro             Document metadata and skip link

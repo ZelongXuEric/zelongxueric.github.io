@@ -6,16 +6,25 @@ import { sortForDisplay } from '../lib/publications';
 interface Props { me: string }
 const { me } = Astro.props;
 const publications = sortForDisplay(await getCollection('publications'));
+// Published work comes first; everything else follows under a heading of its own.
+const groups = [
+  { id: 'publications', title: 'Publications', items: publications.filter((pub) => pub.data.status === 'published') },
+  { id: 'manuscripts', title: 'Under Review & Manuscripts', items: publications.filter((pub) => pub.data.status !== 'published') },
+].filter((group) => group.items.length > 0);
 ---
-<section id="research" class="research" aria-labelledby="research-title">
-  <span id="publications" aria-hidden="true"></span>
-  <h2 class="section-title" id="research-title">Research</h2>
-  <ol class="research__list" role="list">
-    {publications.map((pub) => <Publication pub={pub} me={me} />)}
-  </ol>
-</section>
+<div id="research" class="research">
+  {groups.map((group) => (
+    <section id={group.id} class="research__group" aria-labelledby={`${group.id}-title`}>
+      <h2 class="section-title" id={`${group.id}-title`}>{group.title}</h2>
+      <ol class="research__list" role="list">
+        {group.items.map((pub) => <Publication pub={pub} me={me} />)}
+      </ol>
+    </section>
+  ))}
+</div>
 
 <style>
   .research { margin-top: 36px; }
+  .research__group + .research__group { margin-top: 48px; }
   .research__list { list-style: none; padding: 0; margin: 0; display: grid; gap: 29px; }
 </style>
