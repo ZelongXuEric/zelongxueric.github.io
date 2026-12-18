@@ -85,8 +85,9 @@ are. The status decides the line under the authors:
 A manuscript has no paper link. The circuit discovery paper is one: it must not
 link to a copy or be described as under review.
 
-The FrontierPro and LiveWorldBench author lists are abbreviated as in the CV.
-Replace them with the full lists, and add links, once the papers are public.
+The FrontierPro, LiveWorldBench, and Space Odyssey author lists are abbreviated
+as in the CV. Replace them with the full lists, and add links, once the papers
+are public.
 
 Entries sort by `order`, then newest first using optional `date` or `year`.
 There are no year groups, badges, filters, or duplicated news announcements.
