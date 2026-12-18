@@ -1,5 +1,7 @@
 ---
-title: "FrontierPro: Benchmarking Computer-Use Agents on Closed-Loop Professional Work Across Digital and Physical Worlds"
+# Renamed from "FrontierPro: Benchmarking Computer-Use Agents on Closed-Loop Professional Work Across
+# Digital and Physical Worlds". Only the title follows the new name; the abstract is the earlier version's.
+title: "Agents’ Physical Gaokao: The Entrance Exam Before Agents Enter the Physical World"
 # 17 authors; the names shown are the confirmed ones, in the paper's order.
 authors:
   - Prince Zizhuang Wang
